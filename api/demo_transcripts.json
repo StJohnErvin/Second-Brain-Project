@@ -1,0 +1,1142 @@
+[
+  {
+    "id": "ep_001",
+    "title": "AAI Demo Episode 1 \u2014 Building Blocks",
+    "url": "https://www.youtube.com/watch?v=DEMO_ID_001",
+    "yt_id": "DEMO_ID_001",
+    "published_at": "2025-05-02",
+    "segments": [
+      {
+        "start_ms": 0,
+        "end_ms": 60000,
+        "speaker": "Host",
+        "text": "In episode 1, this segment covers agent frameworks with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about agent frameworks."
+      },
+      {
+        "start_ms": 60000,
+        "end_ms": 120000,
+        "speaker": "Host",
+        "text": "In episode 1, this segment covers evaluation metrics with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about evaluation metrics."
+      },
+      {
+        "start_ms": 120000,
+        "end_ms": 180000,
+        "speaker": "Host",
+        "text": "In episode 1, this segment covers vector databases with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about vector databases."
+      },
+      {
+        "start_ms": 180000,
+        "end_ms": 240000,
+        "speaker": "Host",
+        "text": "In episode 1, this segment covers prompt engineering with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about prompt engineering."
+      },
+      {
+        "start_ms": 240000,
+        "end_ms": 300000,
+        "speaker": "Host",
+        "text": "In episode 1, this segment covers reasoning models with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about reasoning models."
+      },
+      {
+        "start_ms": 300000,
+        "end_ms": 360000,
+        "speaker": "Host",
+        "text": "In episode 1, this segment covers safety alignment with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about safety alignment."
+      },
+      {
+        "start_ms": 360000,
+        "end_ms": 420000,
+        "speaker": "Host",
+        "text": "In episode 1, this segment covers LLM latency with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about LLM latency."
+      },
+      {
+        "start_ms": 420000,
+        "end_ms": 480000,
+        "speaker": "Host",
+        "text": "In episode 1, this segment covers retrieval augmentation with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about retrieval augmentation."
+      }
+    ]
+  },
+  {
+    "id": "ep_002",
+    "title": "AAI Demo Episode 2 \u2014 Building Blocks",
+    "url": "https://www.youtube.com/watch?v=DEMO_ID_002",
+    "yt_id": "DEMO_ID_002",
+    "published_at": "2025-05-03",
+    "segments": [
+      {
+        "start_ms": 0,
+        "end_ms": 60000,
+        "speaker": "Host",
+        "text": "In episode 2, this segment covers agent frameworks with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about agent frameworks."
+      },
+      {
+        "start_ms": 60000,
+        "end_ms": 120000,
+        "speaker": "Host",
+        "text": "In episode 2, this segment covers evaluation metrics with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about evaluation metrics."
+      },
+      {
+        "start_ms": 120000,
+        "end_ms": 180000,
+        "speaker": "Host",
+        "text": "In episode 2, this segment covers vector databases with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about vector databases."
+      },
+      {
+        "start_ms": 180000,
+        "end_ms": 240000,
+        "speaker": "Host",
+        "text": "In episode 2, this segment covers prompt engineering with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about prompt engineering."
+      },
+      {
+        "start_ms": 240000,
+        "end_ms": 300000,
+        "speaker": "Host",
+        "text": "In episode 2, this segment covers reasoning models with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about reasoning models."
+      },
+      {
+        "start_ms": 300000,
+        "end_ms": 360000,
+        "speaker": "Host",
+        "text": "In episode 2, this segment covers safety alignment with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about safety alignment."
+      },
+      {
+        "start_ms": 360000,
+        "end_ms": 420000,
+        "speaker": "Host",
+        "text": "In episode 2, this segment covers LLM latency with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about LLM latency."
+      },
+      {
+        "start_ms": 420000,
+        "end_ms": 480000,
+        "speaker": "Host",
+        "text": "In episode 2, this segment covers retrieval augmentation with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about retrieval augmentation."
+      }
+    ]
+  },
+  {
+    "id": "ep_003",
+    "title": "AAI Demo Episode 3 \u2014 Building Blocks",
+    "url": "https://www.youtube.com/watch?v=DEMO_ID_003",
+    "yt_id": "DEMO_ID_003",
+    "published_at": "2025-05-04",
+    "segments": [
+      {
+        "start_ms": 0,
+        "end_ms": 60000,
+        "speaker": "Host",
+        "text": "In episode 3, this segment covers agent frameworks with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about agent frameworks."
+      },
+      {
+        "start_ms": 60000,
+        "end_ms": 120000,
+        "speaker": "Host",
+        "text": "In episode 3, this segment covers evaluation metrics with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about evaluation metrics."
+      },
+      {
+        "start_ms": 120000,
+        "end_ms": 180000,
+        "speaker": "Host",
+        "text": "In episode 3, this segment covers vector databases with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about vector databases."
+      },
+      {
+        "start_ms": 180000,
+        "end_ms": 240000,
+        "speaker": "Host",
+        "text": "In episode 3, this segment covers prompt engineering with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about prompt engineering."
+      },
+      {
+        "start_ms": 240000,
+        "end_ms": 300000,
+        "speaker": "Host",
+        "text": "In episode 3, this segment covers reasoning models with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about reasoning models."
+      },
+      {
+        "start_ms": 300000,
+        "end_ms": 360000,
+        "speaker": "Host",
+        "text": "In episode 3, this segment covers safety alignment with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about safety alignment."
+      },
+      {
+        "start_ms": 360000,
+        "end_ms": 420000,
+        "speaker": "Host",
+        "text": "In episode 3, this segment covers LLM latency with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about LLM latency."
+      },
+      {
+        "start_ms": 420000,
+        "end_ms": 480000,
+        "speaker": "Host",
+        "text": "In episode 3, this segment covers retrieval augmentation with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about retrieval augmentation."
+      }
+    ]
+  },
+  {
+    "id": "ep_004",
+    "title": "AAI Demo Episode 4 \u2014 Building Blocks",
+    "url": "https://www.youtube.com/watch?v=DEMO_ID_004",
+    "yt_id": "DEMO_ID_004",
+    "published_at": "2025-05-05",
+    "segments": [
+      {
+        "start_ms": 0,
+        "end_ms": 60000,
+        "speaker": "Host",
+        "text": "In episode 4, this segment covers agent frameworks with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about agent frameworks."
+      },
+      {
+        "start_ms": 60000,
+        "end_ms": 120000,
+        "speaker": "Host",
+        "text": "In episode 4, this segment covers evaluation metrics with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about evaluation metrics."
+      },
+      {
+        "start_ms": 120000,
+        "end_ms": 180000,
+        "speaker": "Host",
+        "text": "In episode 4, this segment covers vector databases with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about vector databases."
+      },
+      {
+        "start_ms": 180000,
+        "end_ms": 240000,
+        "speaker": "Host",
+        "text": "In episode 4, this segment covers prompt engineering with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about prompt engineering."
+      },
+      {
+        "start_ms": 240000,
+        "end_ms": 300000,
+        "speaker": "Host",
+        "text": "In episode 4, this segment covers reasoning models with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about reasoning models."
+      },
+      {
+        "start_ms": 300000,
+        "end_ms": 360000,
+        "speaker": "Host",
+        "text": "In episode 4, this segment covers safety alignment with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about safety alignment."
+      },
+      {
+        "start_ms": 360000,
+        "end_ms": 420000,
+        "speaker": "Host",
+        "text": "In episode 4, this segment covers LLM latency with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about LLM latency."
+      },
+      {
+        "start_ms": 420000,
+        "end_ms": 480000,
+        "speaker": "Host",
+        "text": "In episode 4, this segment covers retrieval augmentation with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about retrieval augmentation."
+      }
+    ]
+  },
+  {
+    "id": "ep_005",
+    "title": "AAI Demo Episode 5 \u2014 Building Blocks",
+    "url": "https://www.youtube.com/watch?v=DEMO_ID_005",
+    "yt_id": "DEMO_ID_005",
+    "published_at": "2025-05-06",
+    "segments": [
+      {
+        "start_ms": 0,
+        "end_ms": 60000,
+        "speaker": "Host",
+        "text": "In episode 5, this segment covers agent frameworks with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about agent frameworks."
+      },
+      {
+        "start_ms": 60000,
+        "end_ms": 120000,
+        "speaker": "Host",
+        "text": "In episode 5, this segment covers evaluation metrics with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about evaluation metrics."
+      },
+      {
+        "start_ms": 120000,
+        "end_ms": 180000,
+        "speaker": "Host",
+        "text": "In episode 5, this segment covers vector databases with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about vector databases."
+      },
+      {
+        "start_ms": 180000,
+        "end_ms": 240000,
+        "speaker": "Host",
+        "text": "In episode 5, this segment covers prompt engineering with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about prompt engineering."
+      },
+      {
+        "start_ms": 240000,
+        "end_ms": 300000,
+        "speaker": "Host",
+        "text": "In episode 5, this segment covers reasoning models with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about reasoning models."
+      },
+      {
+        "start_ms": 300000,
+        "end_ms": 360000,
+        "speaker": "Host",
+        "text": "In episode 5, this segment covers safety alignment with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about safety alignment."
+      },
+      {
+        "start_ms": 360000,
+        "end_ms": 420000,
+        "speaker": "Host",
+        "text": "In episode 5, this segment covers LLM latency with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about LLM latency."
+      },
+      {
+        "start_ms": 420000,
+        "end_ms": 480000,
+        "speaker": "Host",
+        "text": "In episode 5, this segment covers retrieval augmentation with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about retrieval augmentation."
+      }
+    ]
+  },
+  {
+    "id": "ep_006",
+    "title": "AAI Demo Episode 6 \u2014 Building Blocks",
+    "url": "https://www.youtube.com/watch?v=DEMO_ID_006",
+    "yt_id": "DEMO_ID_006",
+    "published_at": "2025-05-07",
+    "segments": [
+      {
+        "start_ms": 0,
+        "end_ms": 60000,
+        "speaker": "Host",
+        "text": "In episode 6, this segment covers agent frameworks with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about agent frameworks."
+      },
+      {
+        "start_ms": 60000,
+        "end_ms": 120000,
+        "speaker": "Host",
+        "text": "In episode 6, this segment covers evaluation metrics with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about evaluation metrics."
+      },
+      {
+        "start_ms": 120000,
+        "end_ms": 180000,
+        "speaker": "Host",
+        "text": "In episode 6, this segment covers vector databases with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about vector databases."
+      },
+      {
+        "start_ms": 180000,
+        "end_ms": 240000,
+        "speaker": "Host",
+        "text": "In episode 6, this segment covers prompt engineering with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about prompt engineering."
+      },
+      {
+        "start_ms": 240000,
+        "end_ms": 300000,
+        "speaker": "Host",
+        "text": "In episode 6, this segment covers reasoning models with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about reasoning models."
+      },
+      {
+        "start_ms": 300000,
+        "end_ms": 360000,
+        "speaker": "Host",
+        "text": "In episode 6, this segment covers safety alignment with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about safety alignment."
+      },
+      {
+        "start_ms": 360000,
+        "end_ms": 420000,
+        "speaker": "Host",
+        "text": "In episode 6, this segment covers LLM latency with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about LLM latency."
+      },
+      {
+        "start_ms": 420000,
+        "end_ms": 480000,
+        "speaker": "Host",
+        "text": "In episode 6, this segment covers retrieval augmentation with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about retrieval augmentation."
+      }
+    ]
+  },
+  {
+    "id": "ep_007",
+    "title": "AAI Demo Episode 7 \u2014 Building Blocks",
+    "url": "https://www.youtube.com/watch?v=DEMO_ID_007",
+    "yt_id": "DEMO_ID_007",
+    "published_at": "2025-05-08",
+    "segments": [
+      {
+        "start_ms": 0,
+        "end_ms": 60000,
+        "speaker": "Host",
+        "text": "In episode 7, this segment covers agent frameworks with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about agent frameworks."
+      },
+      {
+        "start_ms": 60000,
+        "end_ms": 120000,
+        "speaker": "Host",
+        "text": "In episode 7, this segment covers evaluation metrics with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about evaluation metrics."
+      },
+      {
+        "start_ms": 120000,
+        "end_ms": 180000,
+        "speaker": "Host",
+        "text": "In episode 7, this segment covers vector databases with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about vector databases."
+      },
+      {
+        "start_ms": 180000,
+        "end_ms": 240000,
+        "speaker": "Host",
+        "text": "In episode 7, this segment covers prompt engineering with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about prompt engineering."
+      },
+      {
+        "start_ms": 240000,
+        "end_ms": 300000,
+        "speaker": "Host",
+        "text": "In episode 7, this segment covers reasoning models with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about reasoning models."
+      },
+      {
+        "start_ms": 300000,
+        "end_ms": 360000,
+        "speaker": "Host",
+        "text": "In episode 7, this segment covers safety alignment with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about safety alignment."
+      },
+      {
+        "start_ms": 360000,
+        "end_ms": 420000,
+        "speaker": "Host",
+        "text": "In episode 7, this segment covers LLM latency with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about LLM latency."
+      },
+      {
+        "start_ms": 420000,
+        "end_ms": 480000,
+        "speaker": "Host",
+        "text": "In episode 7, this segment covers retrieval augmentation with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about retrieval augmentation."
+      }
+    ]
+  },
+  {
+    "id": "ep_008",
+    "title": "AAI Demo Episode 8 \u2014 Building Blocks",
+    "url": "https://www.youtube.com/watch?v=DEMO_ID_008",
+    "yt_id": "DEMO_ID_008",
+    "published_at": "2025-05-09",
+    "segments": [
+      {
+        "start_ms": 0,
+        "end_ms": 60000,
+        "speaker": "Host",
+        "text": "In episode 8, this segment covers agent frameworks with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about agent frameworks."
+      },
+      {
+        "start_ms": 60000,
+        "end_ms": 120000,
+        "speaker": "Host",
+        "text": "In episode 8, this segment covers evaluation metrics with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about evaluation metrics."
+      },
+      {
+        "start_ms": 120000,
+        "end_ms": 180000,
+        "speaker": "Host",
+        "text": "In episode 8, this segment covers vector databases with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about vector databases."
+      },
+      {
+        "start_ms": 180000,
+        "end_ms": 240000,
+        "speaker": "Host",
+        "text": "In episode 8, this segment covers prompt engineering with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about prompt engineering."
+      },
+      {
+        "start_ms": 240000,
+        "end_ms": 300000,
+        "speaker": "Host",
+        "text": "In episode 8, this segment covers reasoning models with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about reasoning models."
+      },
+      {
+        "start_ms": 300000,
+        "end_ms": 360000,
+        "speaker": "Host",
+        "text": "In episode 8, this segment covers safety alignment with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about safety alignment."
+      },
+      {
+        "start_ms": 360000,
+        "end_ms": 420000,
+        "speaker": "Host",
+        "text": "In episode 8, this segment covers LLM latency with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about LLM latency."
+      },
+      {
+        "start_ms": 420000,
+        "end_ms": 480000,
+        "speaker": "Host",
+        "text": "In episode 8, this segment covers retrieval augmentation with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about retrieval augmentation."
+      }
+    ]
+  },
+  {
+    "id": "ep_009",
+    "title": "AAI Demo Episode 9 \u2014 Building Blocks",
+    "url": "https://www.youtube.com/watch?v=DEMO_ID_009",
+    "yt_id": "DEMO_ID_009",
+    "published_at": "2025-05-10",
+    "segments": [
+      {
+        "start_ms": 0,
+        "end_ms": 60000,
+        "speaker": "Host",
+        "text": "In episode 9, this segment covers agent frameworks with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about agent frameworks."
+      },
+      {
+        "start_ms": 60000,
+        "end_ms": 120000,
+        "speaker": "Host",
+        "text": "In episode 9, this segment covers evaluation metrics with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about evaluation metrics."
+      },
+      {
+        "start_ms": 120000,
+        "end_ms": 180000,
+        "speaker": "Host",
+        "text": "In episode 9, this segment covers vector databases with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about vector databases."
+      },
+      {
+        "start_ms": 180000,
+        "end_ms": 240000,
+        "speaker": "Host",
+        "text": "In episode 9, this segment covers prompt engineering with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about prompt engineering."
+      },
+      {
+        "start_ms": 240000,
+        "end_ms": 300000,
+        "speaker": "Host",
+        "text": "In episode 9, this segment covers reasoning models with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about reasoning models."
+      },
+      {
+        "start_ms": 300000,
+        "end_ms": 360000,
+        "speaker": "Host",
+        "text": "In episode 9, this segment covers safety alignment with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about safety alignment."
+      },
+      {
+        "start_ms": 360000,
+        "end_ms": 420000,
+        "speaker": "Host",
+        "text": "In episode 9, this segment covers LLM latency with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about LLM latency."
+      },
+      {
+        "start_ms": 420000,
+        "end_ms": 480000,
+        "speaker": "Host",
+        "text": "In episode 9, this segment covers retrieval augmentation with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about retrieval augmentation."
+      }
+    ]
+  },
+  {
+    "id": "ep_010",
+    "title": "AAI Demo Episode 10 \u2014 Building Blocks",
+    "url": "https://www.youtube.com/watch?v=DEMO_ID_010",
+    "yt_id": "DEMO_ID_010",
+    "published_at": "2025-05-11",
+    "segments": [
+      {
+        "start_ms": 0,
+        "end_ms": 60000,
+        "speaker": "Host",
+        "text": "In episode 10, this segment covers agent frameworks with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about agent frameworks."
+      },
+      {
+        "start_ms": 60000,
+        "end_ms": 120000,
+        "speaker": "Host",
+        "text": "In episode 10, this segment covers evaluation metrics with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about evaluation metrics."
+      },
+      {
+        "start_ms": 120000,
+        "end_ms": 180000,
+        "speaker": "Host",
+        "text": "In episode 10, this segment covers vector databases with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about vector databases."
+      },
+      {
+        "start_ms": 180000,
+        "end_ms": 240000,
+        "speaker": "Host",
+        "text": "In episode 10, this segment covers prompt engineering with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about prompt engineering."
+      },
+      {
+        "start_ms": 240000,
+        "end_ms": 300000,
+        "speaker": "Host",
+        "text": "In episode 10, this segment covers reasoning models with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about reasoning models."
+      },
+      {
+        "start_ms": 300000,
+        "end_ms": 360000,
+        "speaker": "Host",
+        "text": "In episode 10, this segment covers safety alignment with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about safety alignment."
+      },
+      {
+        "start_ms": 360000,
+        "end_ms": 420000,
+        "speaker": "Host",
+        "text": "In episode 10, this segment covers LLM latency with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about LLM latency."
+      },
+      {
+        "start_ms": 420000,
+        "end_ms": 480000,
+        "speaker": "Host",
+        "text": "In episode 10, this segment covers retrieval augmentation with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about retrieval augmentation."
+      }
+    ]
+  },
+  {
+    "id": "ep_011",
+    "title": "AAI Demo Episode 11 \u2014 Building Blocks",
+    "url": "https://www.youtube.com/watch?v=DEMO_ID_011",
+    "yt_id": "DEMO_ID_011",
+    "published_at": "2025-05-12",
+    "segments": [
+      {
+        "start_ms": 0,
+        "end_ms": 60000,
+        "speaker": "Host",
+        "text": "In episode 11, this segment covers agent frameworks with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about agent frameworks."
+      },
+      {
+        "start_ms": 60000,
+        "end_ms": 120000,
+        "speaker": "Host",
+        "text": "In episode 11, this segment covers evaluation metrics with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about evaluation metrics."
+      },
+      {
+        "start_ms": 120000,
+        "end_ms": 180000,
+        "speaker": "Host",
+        "text": "In episode 11, this segment covers vector databases with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about vector databases."
+      },
+      {
+        "start_ms": 180000,
+        "end_ms": 240000,
+        "speaker": "Host",
+        "text": "In episode 11, this segment covers prompt engineering with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about prompt engineering."
+      },
+      {
+        "start_ms": 240000,
+        "end_ms": 300000,
+        "speaker": "Host",
+        "text": "In episode 11, this segment covers reasoning models with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about reasoning models."
+      },
+      {
+        "start_ms": 300000,
+        "end_ms": 360000,
+        "speaker": "Host",
+        "text": "In episode 11, this segment covers safety alignment with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about safety alignment."
+      },
+      {
+        "start_ms": 360000,
+        "end_ms": 420000,
+        "speaker": "Host",
+        "text": "In episode 11, this segment covers LLM latency with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about LLM latency."
+      },
+      {
+        "start_ms": 420000,
+        "end_ms": 480000,
+        "speaker": "Host",
+        "text": "In episode 11, this segment covers retrieval augmentation with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about retrieval augmentation."
+      }
+    ]
+  },
+  {
+    "id": "ep_012",
+    "title": "AAI Demo Episode 12 \u2014 Building Blocks",
+    "url": "https://www.youtube.com/watch?v=DEMO_ID_012",
+    "yt_id": "DEMO_ID_012",
+    "published_at": "2025-05-13",
+    "segments": [
+      {
+        "start_ms": 0,
+        "end_ms": 60000,
+        "speaker": "Host",
+        "text": "In episode 12, this segment covers agent frameworks with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about agent frameworks."
+      },
+      {
+        "start_ms": 60000,
+        "end_ms": 120000,
+        "speaker": "Host",
+        "text": "In episode 12, this segment covers evaluation metrics with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about evaluation metrics."
+      },
+      {
+        "start_ms": 120000,
+        "end_ms": 180000,
+        "speaker": "Host",
+        "text": "In episode 12, this segment covers vector databases with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about vector databases."
+      },
+      {
+        "start_ms": 180000,
+        "end_ms": 240000,
+        "speaker": "Host",
+        "text": "In episode 12, this segment covers prompt engineering with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about prompt engineering."
+      },
+      {
+        "start_ms": 240000,
+        "end_ms": 300000,
+        "speaker": "Host",
+        "text": "In episode 12, this segment covers reasoning models with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about reasoning models."
+      },
+      {
+        "start_ms": 300000,
+        "end_ms": 360000,
+        "speaker": "Host",
+        "text": "In episode 12, this segment covers safety alignment with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about safety alignment."
+      },
+      {
+        "start_ms": 360000,
+        "end_ms": 420000,
+        "speaker": "Host",
+        "text": "In episode 12, this segment covers LLM latency with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about LLM latency."
+      },
+      {
+        "start_ms": 420000,
+        "end_ms": 480000,
+        "speaker": "Host",
+        "text": "In episode 12, this segment covers retrieval augmentation with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about retrieval augmentation."
+      }
+    ]
+  },
+  {
+    "id": "ep_013",
+    "title": "AAI Demo Episode 13 \u2014 Building Blocks",
+    "url": "https://www.youtube.com/watch?v=DEMO_ID_013",
+    "yt_id": "DEMO_ID_013",
+    "published_at": "2025-05-14",
+    "segments": [
+      {
+        "start_ms": 0,
+        "end_ms": 60000,
+        "speaker": "Host",
+        "text": "In episode 13, this segment covers agent frameworks with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about agent frameworks."
+      },
+      {
+        "start_ms": 60000,
+        "end_ms": 120000,
+        "speaker": "Host",
+        "text": "In episode 13, this segment covers evaluation metrics with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about evaluation metrics."
+      },
+      {
+        "start_ms": 120000,
+        "end_ms": 180000,
+        "speaker": "Host",
+        "text": "In episode 13, this segment covers vector databases with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about vector databases."
+      },
+      {
+        "start_ms": 180000,
+        "end_ms": 240000,
+        "speaker": "Host",
+        "text": "In episode 13, this segment covers prompt engineering with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about prompt engineering."
+      },
+      {
+        "start_ms": 240000,
+        "end_ms": 300000,
+        "speaker": "Host",
+        "text": "In episode 13, this segment covers reasoning models with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about reasoning models."
+      },
+      {
+        "start_ms": 300000,
+        "end_ms": 360000,
+        "speaker": "Host",
+        "text": "In episode 13, this segment covers safety alignment with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about safety alignment."
+      },
+      {
+        "start_ms": 360000,
+        "end_ms": 420000,
+        "speaker": "Host",
+        "text": "In episode 13, this segment covers LLM latency with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about LLM latency."
+      },
+      {
+        "start_ms": 420000,
+        "end_ms": 480000,
+        "speaker": "Host",
+        "text": "In episode 13, this segment covers retrieval augmentation with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about retrieval augmentation."
+      }
+    ]
+  },
+  {
+    "id": "ep_014",
+    "title": "AAI Demo Episode 14 \u2014 Building Blocks",
+    "url": "https://www.youtube.com/watch?v=DEMO_ID_014",
+    "yt_id": "DEMO_ID_014",
+    "published_at": "2025-05-15",
+    "segments": [
+      {
+        "start_ms": 0,
+        "end_ms": 60000,
+        "speaker": "Host",
+        "text": "In episode 14, this segment covers agent frameworks with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about agent frameworks."
+      },
+      {
+        "start_ms": 60000,
+        "end_ms": 120000,
+        "speaker": "Host",
+        "text": "In episode 14, this segment covers evaluation metrics with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about evaluation metrics."
+      },
+      {
+        "start_ms": 120000,
+        "end_ms": 180000,
+        "speaker": "Host",
+        "text": "In episode 14, this segment covers vector databases with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about vector databases."
+      },
+      {
+        "start_ms": 180000,
+        "end_ms": 240000,
+        "speaker": "Host",
+        "text": "In episode 14, this segment covers prompt engineering with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about prompt engineering."
+      },
+      {
+        "start_ms": 240000,
+        "end_ms": 300000,
+        "speaker": "Host",
+        "text": "In episode 14, this segment covers reasoning models with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about reasoning models."
+      },
+      {
+        "start_ms": 300000,
+        "end_ms": 360000,
+        "speaker": "Host",
+        "text": "In episode 14, this segment covers safety alignment with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about safety alignment."
+      },
+      {
+        "start_ms": 360000,
+        "end_ms": 420000,
+        "speaker": "Host",
+        "text": "In episode 14, this segment covers LLM latency with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about LLM latency."
+      },
+      {
+        "start_ms": 420000,
+        "end_ms": 480000,
+        "speaker": "Host",
+        "text": "In episode 14, this segment covers retrieval augmentation with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about retrieval augmentation."
+      }
+    ]
+  },
+  {
+    "id": "ep_015",
+    "title": "AAI Demo Episode 15 \u2014 Building Blocks",
+    "url": "https://www.youtube.com/watch?v=DEMO_ID_015",
+    "yt_id": "DEMO_ID_015",
+    "published_at": "2025-05-16",
+    "segments": [
+      {
+        "start_ms": 0,
+        "end_ms": 60000,
+        "speaker": "Host",
+        "text": "In episode 15, this segment covers agent frameworks with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about agent frameworks."
+      },
+      {
+        "start_ms": 60000,
+        "end_ms": 120000,
+        "speaker": "Host",
+        "text": "In episode 15, this segment covers evaluation metrics with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about evaluation metrics."
+      },
+      {
+        "start_ms": 120000,
+        "end_ms": 180000,
+        "speaker": "Host",
+        "text": "In episode 15, this segment covers vector databases with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about vector databases."
+      },
+      {
+        "start_ms": 180000,
+        "end_ms": 240000,
+        "speaker": "Host",
+        "text": "In episode 15, this segment covers prompt engineering with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about prompt engineering."
+      },
+      {
+        "start_ms": 240000,
+        "end_ms": 300000,
+        "speaker": "Host",
+        "text": "In episode 15, this segment covers reasoning models with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about reasoning models."
+      },
+      {
+        "start_ms": 300000,
+        "end_ms": 360000,
+        "speaker": "Host",
+        "text": "In episode 15, this segment covers safety alignment with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about safety alignment."
+      },
+      {
+        "start_ms": 360000,
+        "end_ms": 420000,
+        "speaker": "Host",
+        "text": "In episode 15, this segment covers LLM latency with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about LLM latency."
+      },
+      {
+        "start_ms": 420000,
+        "end_ms": 480000,
+        "speaker": "Host",
+        "text": "In episode 15, this segment covers retrieval augmentation with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about retrieval augmentation."
+      }
+    ]
+  },
+  {
+    "id": "ep_016",
+    "title": "AAI Demo Episode 16 \u2014 Building Blocks",
+    "url": "https://www.youtube.com/watch?v=DEMO_ID_016",
+    "yt_id": "DEMO_ID_016",
+    "published_at": "2025-05-17",
+    "segments": [
+      {
+        "start_ms": 0,
+        "end_ms": 60000,
+        "speaker": "Host",
+        "text": "In episode 16, this segment covers agent frameworks with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about agent frameworks."
+      },
+      {
+        "start_ms": 60000,
+        "end_ms": 120000,
+        "speaker": "Host",
+        "text": "In episode 16, this segment covers evaluation metrics with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about evaluation metrics."
+      },
+      {
+        "start_ms": 120000,
+        "end_ms": 180000,
+        "speaker": "Host",
+        "text": "In episode 16, this segment covers vector databases with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about vector databases."
+      },
+      {
+        "start_ms": 180000,
+        "end_ms": 240000,
+        "speaker": "Host",
+        "text": "In episode 16, this segment covers prompt engineering with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about prompt engineering."
+      },
+      {
+        "start_ms": 240000,
+        "end_ms": 300000,
+        "speaker": "Host",
+        "text": "In episode 16, this segment covers reasoning models with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about reasoning models."
+      },
+      {
+        "start_ms": 300000,
+        "end_ms": 360000,
+        "speaker": "Host",
+        "text": "In episode 16, this segment covers safety alignment with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about safety alignment."
+      },
+      {
+        "start_ms": 360000,
+        "end_ms": 420000,
+        "speaker": "Host",
+        "text": "In episode 16, this segment covers LLM latency with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about LLM latency."
+      },
+      {
+        "start_ms": 420000,
+        "end_ms": 480000,
+        "speaker": "Host",
+        "text": "In episode 16, this segment covers retrieval augmentation with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about retrieval augmentation."
+      }
+    ]
+  },
+  {
+    "id": "ep_017",
+    "title": "AAI Demo Episode 17 \u2014 Building Blocks",
+    "url": "https://www.youtube.com/watch?v=DEMO_ID_017",
+    "yt_id": "DEMO_ID_017",
+    "published_at": "2025-05-18",
+    "segments": [
+      {
+        "start_ms": 0,
+        "end_ms": 60000,
+        "speaker": "Host",
+        "text": "In episode 17, this segment covers agent frameworks with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about agent frameworks."
+      },
+      {
+        "start_ms": 60000,
+        "end_ms": 120000,
+        "speaker": "Host",
+        "text": "In episode 17, this segment covers evaluation metrics with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about evaluation metrics."
+      },
+      {
+        "start_ms": 120000,
+        "end_ms": 180000,
+        "speaker": "Host",
+        "text": "In episode 17, this segment covers vector databases with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about vector databases."
+      },
+      {
+        "start_ms": 180000,
+        "end_ms": 240000,
+        "speaker": "Host",
+        "text": "In episode 17, this segment covers prompt engineering with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about prompt engineering."
+      },
+      {
+        "start_ms": 240000,
+        "end_ms": 300000,
+        "speaker": "Host",
+        "text": "In episode 17, this segment covers reasoning models with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about reasoning models."
+      },
+      {
+        "start_ms": 300000,
+        "end_ms": 360000,
+        "speaker": "Host",
+        "text": "In episode 17, this segment covers safety alignment with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about safety alignment."
+      },
+      {
+        "start_ms": 360000,
+        "end_ms": 420000,
+        "speaker": "Host",
+        "text": "In episode 17, this segment covers LLM latency with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about LLM latency."
+      },
+      {
+        "start_ms": 420000,
+        "end_ms": 480000,
+        "speaker": "Host",
+        "text": "In episode 17, this segment covers retrieval augmentation with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about retrieval augmentation."
+      }
+    ]
+  },
+  {
+    "id": "ep_018",
+    "title": "AAI Demo Episode 18 \u2014 Building Blocks",
+    "url": "https://www.youtube.com/watch?v=DEMO_ID_018",
+    "yt_id": "DEMO_ID_018",
+    "published_at": "2025-05-19",
+    "segments": [
+      {
+        "start_ms": 0,
+        "end_ms": 60000,
+        "speaker": "Host",
+        "text": "In episode 18, this segment covers agent frameworks with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about agent frameworks."
+      },
+      {
+        "start_ms": 60000,
+        "end_ms": 120000,
+        "speaker": "Host",
+        "text": "In episode 18, this segment covers evaluation metrics with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about evaluation metrics."
+      },
+      {
+        "start_ms": 120000,
+        "end_ms": 180000,
+        "speaker": "Host",
+        "text": "In episode 18, this segment covers vector databases with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about vector databases."
+      },
+      {
+        "start_ms": 180000,
+        "end_ms": 240000,
+        "speaker": "Host",
+        "text": "In episode 18, this segment covers prompt engineering with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about prompt engineering."
+      },
+      {
+        "start_ms": 240000,
+        "end_ms": 300000,
+        "speaker": "Host",
+        "text": "In episode 18, this segment covers reasoning models with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about reasoning models."
+      },
+      {
+        "start_ms": 300000,
+        "end_ms": 360000,
+        "speaker": "Host",
+        "text": "In episode 18, this segment covers safety alignment with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about safety alignment."
+      },
+      {
+        "start_ms": 360000,
+        "end_ms": 420000,
+        "speaker": "Host",
+        "text": "In episode 18, this segment covers LLM latency with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about LLM latency."
+      },
+      {
+        "start_ms": 420000,
+        "end_ms": 480000,
+        "speaker": "Host",
+        "text": "In episode 18, this segment covers retrieval augmentation with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about retrieval augmentation."
+      }
+    ]
+  },
+  {
+    "id": "ep_019",
+    "title": "AAI Demo Episode 19 \u2014 Building Blocks",
+    "url": "https://www.youtube.com/watch?v=DEMO_ID_019",
+    "yt_id": "DEMO_ID_019",
+    "published_at": "2025-05-20",
+    "segments": [
+      {
+        "start_ms": 0,
+        "end_ms": 60000,
+        "speaker": "Host",
+        "text": "In episode 19, this segment covers agent frameworks with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about agent frameworks."
+      },
+      {
+        "start_ms": 60000,
+        "end_ms": 120000,
+        "speaker": "Host",
+        "text": "In episode 19, this segment covers evaluation metrics with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about evaluation metrics."
+      },
+      {
+        "start_ms": 120000,
+        "end_ms": 180000,
+        "speaker": "Host",
+        "text": "In episode 19, this segment covers vector databases with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about vector databases."
+      },
+      {
+        "start_ms": 180000,
+        "end_ms": 240000,
+        "speaker": "Host",
+        "text": "In episode 19, this segment covers prompt engineering with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about prompt engineering."
+      },
+      {
+        "start_ms": 240000,
+        "end_ms": 300000,
+        "speaker": "Host",
+        "text": "In episode 19, this segment covers reasoning models with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about reasoning models."
+      },
+      {
+        "start_ms": 300000,
+        "end_ms": 360000,
+        "speaker": "Host",
+        "text": "In episode 19, this segment covers safety alignment with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about safety alignment."
+      },
+      {
+        "start_ms": 360000,
+        "end_ms": 420000,
+        "speaker": "Host",
+        "text": "In episode 19, this segment covers LLM latency with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about LLM latency."
+      },
+      {
+        "start_ms": 420000,
+        "end_ms": 480000,
+        "speaker": "Host",
+        "text": "In episode 19, this segment covers retrieval augmentation with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about retrieval augmentation."
+      }
+    ]
+  },
+  {
+    "id": "ep_020",
+    "title": "AAI Demo Episode 20 \u2014 Building Blocks",
+    "url": "https://www.youtube.com/watch?v=DEMO_ID_020",
+    "yt_id": "DEMO_ID_020",
+    "published_at": "2025-05-21",
+    "segments": [
+      {
+        "start_ms": 0,
+        "end_ms": 60000,
+        "speaker": "Host",
+        "text": "In episode 20, this segment covers agent frameworks with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about agent frameworks."
+      },
+      {
+        "start_ms": 60000,
+        "end_ms": 120000,
+        "speaker": "Host",
+        "text": "In episode 20, this segment covers evaluation metrics with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about evaluation metrics."
+      },
+      {
+        "start_ms": 120000,
+        "end_ms": 180000,
+        "speaker": "Host",
+        "text": "In episode 20, this segment covers vector databases with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about vector databases."
+      },
+      {
+        "start_ms": 180000,
+        "end_ms": 240000,
+        "speaker": "Host",
+        "text": "In episode 20, this segment covers prompt engineering with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about prompt engineering."
+      },
+      {
+        "start_ms": 240000,
+        "end_ms": 300000,
+        "speaker": "Host",
+        "text": "In episode 20, this segment covers reasoning models with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about reasoning models."
+      },
+      {
+        "start_ms": 300000,
+        "end_ms": 360000,
+        "speaker": "Host",
+        "text": "In episode 20, this segment covers safety alignment with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about safety alignment."
+      },
+      {
+        "start_ms": 360000,
+        "end_ms": 420000,
+        "speaker": "Host",
+        "text": "In episode 20, this segment covers LLM latency with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about LLM latency."
+      },
+      {
+        "start_ms": 420000,
+        "end_ms": 480000,
+        "speaker": "Host",
+        "text": "In episode 20, this segment covers retrieval augmentation with practical tips, tradeoffs, and pitfalls. We discuss implementation details and lessons learned about retrieval augmentation."
+      }
+    ]
+  }
+]
